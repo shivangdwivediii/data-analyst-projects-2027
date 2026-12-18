@@ -1,0 +1,32 @@
+{
+  "transactions": [
+    [
+      "transaction_id",
+      "INTEGER"
+    ],
+    [
+      "amount",
+      "REAL"
+    ],
+    [
+      "new_device",
+      "INTEGER"
+    ],
+    [
+      "foreign_txn",
+      "INTEGER"
+    ],
+    [
+      "recent_attempts",
+      "INTEGER"
+    ],
+    [
+      "night_txn",
+      "INTEGER"
+    ],
+    [
+      "is_fraud",
+      "INTEGER"
+    ]
+  ]
+}

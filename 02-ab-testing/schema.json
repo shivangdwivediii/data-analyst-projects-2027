@@ -1,0 +1,24 @@
+{
+  "experiment": [
+    [
+      "user_id",
+      "INTEGER"
+    ],
+    [
+      "variant",
+      "TEXT"
+    ],
+    [
+      "device",
+      "TEXT"
+    ],
+    [
+      "converted",
+      "INTEGER"
+    ],
+    [
+      "revenue",
+      "REAL"
+    ]
+  ]
+}

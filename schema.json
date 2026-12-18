@@ -1,0 +1,38 @@
+{
+  "sales": [
+    [
+      "sale_id",
+      "INTEGER"
+    ],
+    [
+      "sale_date",
+      "TEXT"
+    ],
+    [
+      "item",
+      "TEXT"
+    ],
+    [
+      "unit_price",
+      "TEXT"
+    ],
+    [
+      "quantity",
+      "TEXT"
+    ],
+    [
+      "total",
+      "TEXT"
+    ]
+  ],
+  "menu": [
+    [
+      "item",
+      "TEXT"
+    ],
+    [
+      "price",
+      "INTEGER"
+    ]
+  ]
+}

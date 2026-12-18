@@ -1,0 +1,20 @@
+{
+  "orders": [
+    [
+      "order_id",
+      "INTEGER"
+    ],
+    [
+      "customer_id",
+      "INTEGER"
+    ],
+    [
+      "order_date",
+      "TEXT"
+    ],
+    [
+      "amount",
+      "REAL"
+    ]
+  ]
+}

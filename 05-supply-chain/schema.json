@@ -1,0 +1,28 @@
+{
+  "orders": [
+    [
+      "order_id",
+      "INTEGER"
+    ],
+    [
+      "region",
+      "TEXT"
+    ],
+    [
+      "service",
+      "TEXT"
+    ],
+    [
+      "promised_days",
+      "INTEGER"
+    ],
+    [
+      "actual_days",
+      "INTEGER"
+    ],
+    [
+      "order_value",
+      "REAL"
+    ]
+  ]
+}

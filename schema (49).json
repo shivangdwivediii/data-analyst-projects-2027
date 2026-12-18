@@ -1,0 +1,36 @@
+{
+  "employees": [
+    [
+      "employee_id",
+      "INTEGER"
+    ],
+    [
+      "department",
+      "TEXT"
+    ],
+    [
+      "age",
+      "INTEGER"
+    ],
+    [
+      "tenure_years",
+      "INTEGER"
+    ],
+    [
+      "monthly_salary",
+      "REAL"
+    ],
+    [
+      "overtime",
+      "TEXT"
+    ],
+    [
+      "satisfaction",
+      "INTEGER"
+    ],
+    [
+      "attrition",
+      "TEXT"
+    ]
+  ]
+}

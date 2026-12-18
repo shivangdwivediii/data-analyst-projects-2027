@@ -1,0 +1,40 @@
+{
+  "sessions": [
+    [
+      "session_id",
+      "INTEGER"
+    ],
+    [
+      "month",
+      "TEXT"
+    ],
+    [
+      "device",
+      "TEXT"
+    ],
+    [
+      "source",
+      "TEXT"
+    ],
+    [
+      "visit",
+      "INTEGER"
+    ],
+    [
+      "product_view",
+      "INTEGER"
+    ],
+    [
+      "add_to_cart",
+      "INTEGER"
+    ],
+    [
+      "checkout",
+      "INTEGER"
+    ],
+    [
+      "purchase",
+      "INTEGER"
+    ]
+  ]
+}
